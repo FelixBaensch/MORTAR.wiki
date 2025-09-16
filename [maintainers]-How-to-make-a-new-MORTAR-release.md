@@ -1,7 +1,7 @@
 * Adjust the MORTAR version number in the following Files:
     * build-logic/src/main/resources/messages/MortarBundle.properties
         * Update property "app.version"
-        * This will trigger an automatic workflow that generates a new App ID for the InnoSetup script
+        * This will trigger an automatic workflow that generates a new App ID for the InnoSetup script (in build-logic/src/main/resources/inno_setup/app-ids.yml when the localWinDeploy task is executed)
     * CITATION.cff (leave the DOI, adjust the release date and the version)
         * DOI points to all archived versions on Zenodo
     * README.md (especially all the links to the latest release!)
