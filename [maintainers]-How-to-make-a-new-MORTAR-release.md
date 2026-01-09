@@ -7,7 +7,7 @@
         * DOI points to all archived versions on Zenodo
     * README.md (especially all the links to the latest release!)
     * BasicDefinitions class
-    * deployment.yml (multiple places!)
+    * deployment.yml
     * Tutorial PDF document
         * draft: [MORTAR_Tutorial_Draft](https://docs.google.com/document/d/1dbpSZfdmOYaQqdYTDZj0NfKuy9TMp6T4SF6lCBB7bFo/edit?usp=sharing)
         * The Google doc is named "*_Draft" but this addition has to be removed when replacing the tutorial file in the GitHub repo
