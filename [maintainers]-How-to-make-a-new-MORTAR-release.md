@@ -19,8 +19,7 @@
 * Before pushing these changes, execute Gradle "clean" and then Gradle "build" to see whether everything is working fine
 * Push the changes and merge them into main
 * After a push to production or main, the deployment.yml workflow creates all the distribution/deployment packages which can be downloaded as artifacts at the Summary page of the respective workflow run (if they are not listed in the artifacts on the summary page, check the respective workflow runs for download links to the respective artifact)
-* Execute the Gradle tasks "fatJar" and "fatJarAarch64" locally to generate the two JARs with all runtime dependencies included (will be in build -> libs and need to be attached to the release, see below)
-* You can also create the deployment packages locally for testing purposes (Gradle tasks "localLinuxDeb", "localLinuxRpm", "localMacDmgArm", "localMacDmgIntel", "localWinDeploy")
+* You can also create the deployment packages locally for testing purposes (Gradle tasks "localLinuxDeb", "localLinuxRpm", "localMacDmgArm", "localMacDmgIntel", "localWinDeploy", "fatJar", "fatJarAarch64")
         * Note that these tasks have to be executed on a machine running the respective OS!
 * Mark a new release on GitHub with change notes and attach to it:
     * The Windows installer .exe
