@@ -2,7 +2,7 @@ On the `production` branch:
 * Adjust the MORTAR version number in the following Files:
     * gradle.properties
     * build-logic/src/main/resources/messages/MortarBundle.properties
-    * Update property "app.version"
+        * Update property "app.version"
         * This will trigger an automatic workflow that generates a new App ID for the InnoSetup script (in build-logic/src/main/resources/inno_setup/app-ids.yml when the localWinDeploy task is executed)
     * CITATION.cff (leave the DOI, adjust the release date and the version)
         * DOI points to all archived versions on Zenodo
