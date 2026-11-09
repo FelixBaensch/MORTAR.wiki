@@ -1,3 +1,4 @@
+On the `production` branch:
 * Adjust the MORTAR version number in the following Files:
     * gradle.properties
     * build-logic/src/main/resources/messages/MortarBundle.properties
@@ -17,7 +18,8 @@
         * Refresh the table of contents at the end
         * Download the document as a PDF file and place it in the "Tutorial" folder of the repository
 * Before pushing these changes, execute Gradle "clean" and then Gradle "build" to see whether everything is working fine
-* Push the changes and merge them into main
+* Push the changes and merge them into main via a PR
+<br><br>On the `main` branch:<br>
 * After a push to production or main, the deployment.yml workflow creates all the distribution/deployment packages which can be downloaded as artifacts at the Summary page of the respective workflow run (if they are not listed in the artifacts on the summary page, check the respective workflow runs for download links to the respective artifact)
 * You can also create the deployment packages locally for testing purposes (Gradle tasks "localLinuxDeb", "localLinuxRpm", "localMacDmgArm", "localMacDmgIntel", "localWinDeploy", "fatJar", "fatJarAarch64")
         * Note that these tasks have to be executed on a machine running the respective OS!
